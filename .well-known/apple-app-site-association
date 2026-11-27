@@ -1,0 +1,8 @@
+{
+  "applinks": {
+    "details": [
+      { "appIDs": ["9HK75C8Z56.com.danielschwartz.CardPerks"],
+        "components": [ { "/": "/plaid/*" } ] }
+    ]
+  }
+}
